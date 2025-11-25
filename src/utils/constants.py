@@ -1,0 +1,6 @@
+URL = "https://www.etsi.org/deliver/etsi_ts/123500_123599/123501/15.02.00_60/ts_123501v150200p.pdf"
+GROQ_LLM_MODEL = "openai/gpt-oss-20b"
+HUGGINGFACE_EMBEDDING_MODEL = "all-MiniLM-L6-v2"
+RAW_DATA_PATH = "data/raw"
+PROCESSED_DATA_PATH = "data/processed"
+VECTORSTORE_PATH = "data/vectorstore"

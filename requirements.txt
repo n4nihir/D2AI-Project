@@ -1,0 +1,49 @@
+# Core LangChain / LangGraph
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain_huggingface
+langchain_groq
+langchain-openai
+langchain-tavily
+
+# Vector DB
+faiss-cpu
+chromadb
+
+# BS
+beautifulsoup4
+
+# Embeddings / Transformers
+sentence-transformers
+transformers
+huggingface-hub
+
+# Optional local LLM runtimes
+ollama
+
+# PDF parsing
+pymupdf
+pypdf
+
+# Data processing
+numpy
+pandas
+
+# Web / UI
+streamlit
+fastapi
+uvicorn
+
+# Persistence (memory, caching)
+sqlite-utils
+
+# Utility packages
+python-dotenv
+requests
+tqdm
+
+# Numexpr
+Numexpr
